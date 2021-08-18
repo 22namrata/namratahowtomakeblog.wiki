@@ -51,9 +51,14 @@
 
 3. Click on **Save Setting**.
 
-
+![](https://github.com/22namrata/namratahowtomakeblog/blob/main/2021-08-18%20(6).png)
 
 4. Click on **Return to My Home**.
+
+## How to create a Page.
+
+1. Click on **Pages > Add new** on the side bar of the dashboard. 
+
 
 
 
