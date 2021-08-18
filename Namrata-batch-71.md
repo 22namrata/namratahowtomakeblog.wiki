@@ -69,6 +69,7 @@
 
 ![](https://github.com/22namrata/namratahowtomakeblog/blob/main/2021-08-18%20(9).png)
 
+**Note:** You can create as many pages you want. For example: **Homepage, Blog, About, Services, Contact, and Links.**
 
 ## How to create a Menu 
 
@@ -86,7 +87,13 @@
 
 5. Click on **Next**.
 
- 
+![](https://github.com/22namrata/namratahowtomakeblog/blob/main/2021-08-18%20(12).png) 
+
+6. Click on **Add items** and add pages that you created.
+
+7. Click on **Save Changes**. 
+
+
 
 
 
