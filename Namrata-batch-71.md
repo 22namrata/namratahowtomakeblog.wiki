@@ -74,6 +74,10 @@
 
 1. Once you come back home page, click on **Appearance > Menus**.
 
+![](https://github.com/22namrata/namratahowtomakeblog/blob/main/2021-08-18%20(10).png)
+
+2. Next screen, click on **Create New Menu**. 
+
 
 
 
