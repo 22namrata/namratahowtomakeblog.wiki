@@ -45,6 +45,17 @@
 
 1. Click on** Name your Site** mentioned in the red box. 
 
+![](https://github.com/22namrata/namratahowtomakeblog/blob/main/2021-08-18%20(5).png)
+
+2. Enter a **Site title**.
+
+3. Click on **Save Setting**.
+
+
+
+4. Click on **Return to My Home**.
+
+
 
 
 
