@@ -93,6 +93,25 @@
 
 7. Click on **Save Changes**. 
 
+![](https://github.com/22namrata/namratahowtomakeblog/blob/main/2021-08-18%20(13).png)
+
+**Note:** You can also rearrange the order according to your choice.
+
+8. Once you save the changes, the top menu will appear on the right hand side of the site.
+
+## How to confirm the Email Address.  
+
+1. From the **Site Setup**, click on **Confirm your email address**. 
+
+2. Go to your email account and check the email that has been sent from **WordPress.com**. Once you find it, click on **Confirm Now**.
+
+
+
+
+
+
+
+
 
 
 
