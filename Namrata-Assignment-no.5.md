@@ -26,7 +26,7 @@
 
 ## How to create an account.
 
-1. Click on [WordPress.com](wordpress.com)
+1. Click on [WordPress.com](https://wordpress.com/create/?aff=15767&cid=1654213&cmp_id=11549382845&adg_id=111353876614&kwd=wordpress&device=c)
 
 2. Click on **Start your website**.
 
@@ -153,7 +153,7 @@
 
 **Tip:** You can change the name of site, edit pages, add more pages to top menu anytime you want.
 
-To know more information, please visit [WordPress.com](#WordPress-.-com) 
+To know more information, please visit [WordPress.com](https://wordpress.com/create/?aff=15767&cid=1654213&cmp_id=11549382845&adg_id=111353876614&kwd=wordpress&device=c) 
 
 
 
