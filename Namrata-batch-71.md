@@ -3,7 +3,7 @@
 
 ### Wordpress.com is a platform that gives a platform for new users and professionals to write blogs and other services.
 
-### Quick links.
+### Table of content.
 
 [How to create an account](#How-to-create-an-account)
 
