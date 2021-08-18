@@ -113,7 +113,11 @@
 
 2. Click on **Post > Add New**. 
 
+![](https://github.com/22namrata/namratahowtomakeblog/blob/main/2021-08-18%20(15).png)
 
+3. Start creating your post or write the blog.
+
+4. Once you're done, click on the **Publish **. 
 
 
 
