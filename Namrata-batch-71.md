@@ -151,7 +151,9 @@
 
 ### Note: You can edit or delete the post anytime you want. 
 
-**Tip:** You can change the name of site, edit pages, add more pages to top menu anytime you want. 
+**Tip:** You can change the name of site, edit pages, add more pages to top menu anytime you want.
+
+To know more information, please visit [WordPress.com](#WordPress-.-com) 
 
 
 
