@@ -24,4 +24,10 @@
 
 2. In the given suggestions, choose the **Free** domain name.
 
+![](https://github.com/22namrata/namratahowtomakeblog/blob/main/2021-08-18%20(1).png) 
+  
+### Note: You can also choose the one year free domain name plan but if you're a beginner, go with the free domain name.
+
+3. After choosing the free domain name, click on **Start with a free site**. 
+
  
