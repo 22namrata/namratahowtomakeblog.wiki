@@ -78,6 +78,16 @@
 
 2. Next screen, click on **Create New Menu**. 
 
+![](https://github.com/22namrata/namratahowtomakeblog/blob/main/2021-08-18%20(11).png)
+
+3. Select menu location as **Primary**.
+
+4. Give a name to your menu.
+
+5. Click on **Next**.
+
+ 
+
 
 
 
