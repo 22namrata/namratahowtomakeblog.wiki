@@ -105,6 +105,13 @@
 
 2. Go to your email account and check the email that has been sent from **WordPress.com**. Once you find it, click on **Confirm Now**.
 
+![](https://github.com/22namrata/namratahowtomakeblog/blob/main/1629294815340%20naomi.jpg)
+
+## How to upload a Blog. 
+
+1. Go back to **My home**.
+
+2. Click on **Post > Add New**. 
 
 
 
