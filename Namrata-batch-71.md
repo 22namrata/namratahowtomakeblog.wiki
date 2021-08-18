@@ -41,6 +41,14 @@
 
 ![](https://github.com/22namrata/namratahowtomakeblog/blob/main/2021-08-18%20(4).png)
 
+## How to Launch your site. 
+
+1. Click on the **Launch your site** from the **Site Setup**. 
+
+
+
+
+
 ## How to Name your Site. 
 
 1. Click on** Name your Site** mentioned in the red box. 
@@ -118,6 +126,12 @@
 3. Start creating your post or write the blog.
 
 4. Once you're done, click on the **Publish **. 
+
+![](https://github.com/22namrata/namratahowtomakeblog/blob/main/2021-08-18%20(16).png)
+
+Note: You can edit or delete the post anytime you want. 
+
+
 
 
 
