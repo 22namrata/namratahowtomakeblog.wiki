@@ -39,6 +39,12 @@
 
 5. Complete the checkpoints mentioned under **Site Setup**. 
 
+![](https://github.com/22namrata/namratahowtomakeblog/blob/main/2021-08-18%20(4).png)
+
+## How to Name your Site. 
+
+1. Click on** Name your Site** mentioned in the red box. 
+
 
 
 
