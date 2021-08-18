@@ -59,7 +59,9 @@
 
 1. Click on **Pages > Add new** on the side bar of the dashboard. 
 
+![](https://github.com/22namrata/namratahowtomakeblog/blob/main/2021-08-18%20(7).png)
 
+2. Select a layout as you wish or click on **Blank Page** and edit. 
 
 
 
