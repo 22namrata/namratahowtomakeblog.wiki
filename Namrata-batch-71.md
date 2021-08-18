@@ -12,8 +12,16 @@
 
 4. Create an username.
 
-5. Set a password. 
+5. Set a password.
 
 6. Click on **Create your account**.
 
+![](https://github.com/22namrata/namratahowtomakeblog/blob/main/wordpress-new-account-5c5b54e846e0fb0001dccec0%2022.png)
 
+## How to choose a domain name
+
+1. Once the next slide appears, create a domain name as per your choice. 
+
+2. In the given suggestions, choose the **Free** domain name.
+
+ 
