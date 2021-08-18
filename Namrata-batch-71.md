@@ -63,6 +63,9 @@
 
 2. Select a layout as you wish or click on **Blank Page** and edit. 
 
+![](https://github.com/22namrata/namratahowtomakeblog/blob/main/2021-08-18%20(8).png)
+
+3. Click on **Publish**. 
 
 
 
