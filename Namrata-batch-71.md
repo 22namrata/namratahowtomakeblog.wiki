@@ -67,6 +67,15 @@
 
 3. Click on **Publish**. 
 
+![](https://github.com/22namrata/namratahowtomakeblog/blob/main/2021-08-18%20(9).png)
+
+
+## How to create a Menu 
+
+1. Once you come back home page, click on **Appearance > Menus**.
+
+
+
 
 
 
