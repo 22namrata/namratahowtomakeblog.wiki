@@ -1,8 +1,30 @@
+
 # How to publish your Free Blog on WordPress.com
 
 ### Wordpress.com is a platform that gives a platform for new users and professionals to write blogs and other services.
 
-## How to create an account on WordPress.com
+### Quick links.
+
+[How to create an account](#How-to-create-an-account)
+
+[How to choose a Domain name](#How-to-choose-a-Domain-name)
+
+[How to Launch your site](#How-to-launch-your-site)
+
+[How to name your site](#How-to-name-your-site)
+
+[How to create a Page](#How-to-create-a-Page)
+
+[How to create a Menu](#How-to-create-a-Menu)
+
+[How to create a Page](#How-to-create-a-Page)
+
+[How to confirm the Email Address](#How-to-confirm-the-Email-Address)
+
+[How to upload a Blog](#How-to-uplaod-a-Blog)
+
+
+## How to create an account.
 
 1. Click on [WordPress.com](wordpress.com)
 
@@ -45,9 +67,7 @@
 
 1. Click on the **Launch your site** from the **Site Setup**. 
 
-
-
-
+![](https://github.com/22namrata/namratahowtomakeblog/blob/main/2021-08-18%20(17).png)
 
 ## How to Name your Site. 
 
@@ -129,9 +149,9 @@
 
 ![](https://github.com/22namrata/namratahowtomakeblog/blob/main/2021-08-18%20(16).png)
 
-Note: You can edit or delete the post anytime you want. 
+### Note: You can edit or delete the post anytime you want. 
 
-
+**Tip:** You can change the name of site, edit pages, add more pages to top menu anytime you want. 
 
 
 
